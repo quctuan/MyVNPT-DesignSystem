@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "ic_Camera_person.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
